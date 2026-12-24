@@ -4,19 +4,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CineMax Pro</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#000;overflow:hidden;font-family:Arial}
-#screen{position:fixed;inset:0;background-repeat:no-repeat;background-size:400% 300%;background-position:0% 0%;transition:opacity .25s}
-#load{position:fixed;left:8%;right:8%;bottom:9%;height:12px;background:#ffffff44;border-radius:20px;overflow:hidden;z-index:5}
+body{margin:0;background:#000;overflow:hidden}
+#screen{position:fixed;inset:0;background-image:url('IMG_20261224_222541_997.jpg');background-repeat:no-repeat;background-size:455% 326%;background-position:4% 2%;transition:opacity .25s}
+#load{position:fixed;left:8%;right:8%;bottom:8%;height:12px;background:#ffffff44;border-radius:20px;overflow:hidden;z-index:5}
 #load div{height:100%;width:0;background:linear-gradient(90deg,#8b00ff,#ff00d4);animation:bhare 3.2s ease forwards}
 @keyframes bhare{to{width:100%}}
-#msg{position:fixed;inset:0;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;text-align:center;padding:30px;background:#07030d;z-index:9}
-.tap{position:fixed;bottom:0;height:11%;width:20%;z-index:6;cursor:pointer}
-#back{position:fixed;top:0;left:0;width:18%;height:9%;z-index:6;cursor:pointer}
+.tap{position:fixed;bottom:0;height:11%;width:20%;z-index:6}
+#back{position:fixed;top:0;left:0;width:18%;height:9%;z-index:6}
 </style>
 </head>
 <body>
-<div id="msg">👑<br>CineMax Pro<br><small>Photo load ho rahi hai bhai...</small></div>
 <div id="screen"></div>
 <div id="load"><div></div></div>
 <div id="back" onclick="jao('home')"></div>
@@ -27,9 +24,9 @@ body{margin:0;background:#000;overflow:hidden;font-family:Arial}
 <div class="tap" style="left:80%" onclick="jao('profile')"></div>
 <script>
 var page={
-intro:[0,0],home:[33.333,0],categories:[66.666,0],detail:[100,0],
-player:[0,50],downloads:[33.333,50],watchlist:[66.666,50],profile:[100,50],
-premium:[0,100],settings:[33.333,100],earn:[66.666,100],admin:[100,100]
+intro:[4,2],home:[35,2],categories:[66,2],detail:[97,2],
+player:[4,50],downloads:[35,50],watchlist:[66,50],profile:[97,50],
+premium:[4,98],settings:[35,98],earn:[66,98],admin:[97,98]
 };
 var screen=document.getElementById('screen');
 function jao(name){
@@ -42,30 +39,10 @@ http://document.getElementById('load').style.display=(name=='intro')?'block':'no
 },180);
 }
 http://screen.onclick=function(e){
-var x=e.clientX/window.innerWidth, y=e.clientY/window.innerHeight;
-if(y>0.28 && y<0.62 && x>0.08 && x<0.92){jao('detail')}
+var x=e.clientX/window.innerWidth,y=e.clientY/window.innerHeight;
+if(y>0.25&&y<0.65&&x>0.08&&x<0.92){jao('detail')}
 };
-fetch('https://api.github.com/repos/royalvikas56567878-droid/CineMaxPro-/contents/')
-.then(function(r){return http://r.json()})
-.then(function(files){
-var photo=null;
-for(var i=0;i<files.length;i++){
-var n=files[i].name.toLowerCase();
-if(n.endsWith('.jpg')||n.endsWith('.jpeg')||n.endsWith('.png')||n.endsWith('.webp')){photo=files[i].download_url;break}
-}
-if(!photo){document.getElementById('msg').innerHTML='Bhai photo wali file mili nahi<br><small>GitHub wale page ki photo bhej de</small>';return}
-var img=new Image();
-http://img.onload=function(){
-http://screen.style.backgroundImage='url('+photo+')';
-http://document.getElementById('msg').style.display='none';
-jao('intro');
 setTimeout(function(){jao('home')},3600);
-};
-http://img.src=photo;
-})
-.catch(function(){
-http://document.getElementById('msg').innerHTML='Bhai net se photo nahi aayi<br><small>Page dobara load kar ke dekh</small>';
-});
 </script>
 </body>
 </html>
