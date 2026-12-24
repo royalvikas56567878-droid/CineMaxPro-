@@ -1,65 +1,126 @@
 <!DOCTYPE html>
-<html>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CineMax Pro</title>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>CineMax Pro</title>
 <style>
-*{box-sizing:border-box}body{background:#07030d;color:white;font-family:Arial;margin:0;padding-bottom:75px}
-#intro{position:fixed;inset:0;z-index:99;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(rgba(60,0,110,.35),rgba(0,0,0,.88)),url(https://image.tmdb.org/t/p/original/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg) center/cover;animation:band 1s ease 3.6s forwards}
-#intro .taaj{font-size:75px;filter:drop-shadow(0 0 25px gold);animation:bada 1s ease}
-#intro h1{font-size:54px;margin:0;text-shadow:0 0 30px #a100ff}#intro h1 span{color:#ff00d4}
-#intro i{color:#ffd700;font-size:36px}.play{font-size:90px;color:#d400ff;text-shadow:0 0 45px #d400ff;animation:dhadak 1s infinite}
-@keyframes dhadak{50%{transform:scale(1.12)}}
-.bar{width:78%;height:13px;background:rgba(255,255,255,.2);border-radius:20px;overflow:hidden;margin-top:22px}
-.bar div{height:100%;background:linear-gradient(90deg,#8b00ff,#ff00d4);animation:load 3.4s ease forwards}
-@keyframes load{from{width:0}to{width:100%}}@keyframes bada{from{transform:scale(.3)}to{transform:scale(1)}}
-@keyframes band{to{opacity:0;visibility:hidden}}
-.top{display:flex;justify-content:space-between;align-items:center;padding:15px;font-size:22px}.top b span{color:#ff00d4}
-.hero{margin:0 12px;height:230px;border-radius:18px;background:linear-gradient(90deg,rgba(0,0,0,.85),transparent),url(https://picsum.photos/seed/pathaan/800/500) center/cover;padding:25px;display:flex;flex-direction:column;justify-content:center}
-.hero h1{color:#ffd27a;font-size:42px;margin:0}
-.btn{background:linear-gradient(90deg,#8b00ff,#ff00d4);color:white;border:0;padding:12px 24px;border-radius:30px;font-size:16px;width:180px}
-h3{margin:22px 15px 10px}.row{display:flex;gap:12px;overflow-x:auto;padding:0 15px}
-.card{min-width:105px}.card img{width:105px;height:145px;object-fit:cover;border-radius:12px}.card div{text-align:center;font-weight:bold;margin-top:6px}
-.cat{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:0 15px}
-.cat div{padding:20px 5px;text-align:center;border-radius:15px;background:linear-gradient(135deg,#2a0050,#120024);border:1px solid #7b00ff}
-.premium{margin:22px 15px;padding:18px;border-radius:18px;background:linear-gradient(90deg,#5b00b8,#a100c9);display:flex;justify-content:space-between;align-items:center}
-.premium button{background:#ffd700;border:0;padding:12px;border-radius:25px;font-weight:bold}
-.nav{position:fixed;bottom:0;left:0;right:0;background:#0d0218;display:flex;justify-content:space-around;padding:10px 0;border-top:1px solid #5b00b8;font-size:12px;text-align:center}
+*{box-sizing:border-box}body{margin:0;background:#05010d;color:#fff;font-family:Arial;padding-bottom:70px}
+#intro{position:fixed;inset:0;z-index:99;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(rgba(70,0,130,.25),rgba(0,0,0,.9)),url(https://en.wikipedia.org/wiki/Special:FilePath/Pathaan_film_poster.jpg?width=800) center/cover;animation:band 1s 3.8s forwards}
+@keyframes band{to{opacity:0;visibility:hidden}}@keyframes load{to{width:80%}}@keyframes dhadak{50%{transform:scale(1.12)}}
+.taaj{font-size:70px;filter:drop-shadow(0 0 25px gold)}h1.logo{font-size:52px;margin:0}h1.logo span{color:#ff00d4}
+.play{font-size:85px;color:#d400ff;text-shadow:0 0 45px #d400ff;animation:dhadak 1s infinite}
+.bar{width:78%;height:12px;background:#ffffff33;border-radius:20px;overflow:hidden}.bar div{height:100%;width:0;background:linear-gradient(90deg,#8b00ff,#ff00d4);animation:load 3.4s forwards}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px;font-size:21px}.top b span{color:#ff00d4}
+.hero{margin:0 12px;height:220px;border-radius:18px;padding:22px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,#000d,transparent),url(https://en.wikipedia.org/wiki/Special:FilePath/Pathaan_film_poster.jpg?width=800) center/cover}
+.hero h1{color:#ffd27a;font-size:44px;margin:0}.btn{background:linear-gradient(90deg,#8b00ff,#ff00d4);color:#fff;border:0;padding:13px 24px;border-radius:30px;font-size:16px}
+h3{margin:20px 15px 10px;display:flex;justify-content:space-between}h3 small{color:#bbb}
+.row{display:flex;gap:12px;overflow-x:auto;padding:0 15px}.card{min-width:105px}.card img{width:105px;height:150px;object-fit:cover;border-radius:12px}.card div{text-align:center;font-weight:bold;margin-top:6px}
+.cat{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:0 15px}.cat div{padding:18px 4px;text-align:center;border-radius:15px;background:linear-gradient(135deg,#2a0050,#120024);border:1px solid #7b00ff}
+.premium{margin:20px 15px;padding:18px;border-radius:18px;background:linear-gradient(90deg,#5b00b8,#a100c9);display:flex;justify-content:space-between;align-items:center}
+.premium button,.gold{background:#ffd700;border:0;padding:12px 18px;border-radius:25px;font-weight:bold}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#0d0218;display:flex;justify-content:space-around;padding:9px 0;border-top:1px solid #5b00b8;font-size:12px;text-align:center;z-index:40}
 .nav div{cursor:pointer}.nav .on{color:#ff00d4}.page{display:none}.page.on{display:block}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:15px}
-.grid div{height:150px;border-radius:16px;background:linear-gradient(135deg,#3b0070,#120024);display:flex;align-items:flex-end;padding:15px;font-size:20px;font-weight:bold;border:1px solid #7b00ff}
-#detail{display:none;position:fixed;inset:0;background:#07030d;z-index:50;overflow:auto}#detail img{width:100%;height:380px;object-fit:cover}
-.pad{padding:18px}.tag{display:inline-block;background:#24103d;padding:7px 14px;border-radius:20px;margin:4px}
-.close{position:absolute;top:15px;left:15px;background:black;color:white;border:0;border-radius:50%;width:42px;height:42px;font-size:20px}
-.profile{text-align:center;padding:35px}.list{margin:15px;padding:17px;background:#150826;border-radius:15px}
-</style>
-</head>
-<body>
-<div id="intro"><div class="taaj">👑</div><h1>CineMax <span>Pro</span></h1><i>Pro</i><p>Watch Unlimited Movies<br>& Web Series</p><div class="play">▶</div><p style="color:#ffd700"><i style="font-size:22px">Entertainment Without Limits...</i></p><div class="bar"><div></div></div><p>Loading...</p></div>
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:15px}.grid div{height:165px;border-radius:16px;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;font-size:20px;font-weight:bold;background-size:cover;background-position:center;border:1px solid #7b00ff}
+.tabs{display:flex;gap:12px;padding:0 15px}.tabs div{flex:1;text-align:center;padding:12px;border-radius:25px;background:#1c0b33}.tabs .on{background:#a100ff}
+.tag{display:inline-block;background:#24103d;padding:7px 14px;border-radius:20px;margin:4px}
+.list{margin:12px 15px;padding:16px;background:#150826;border-radius:15px;display:flex;justify-content:space-between;align-items:center}
+.list img{width:75px;height:55px;object-fit:cover;border-radius:10px}
+#detail,#player{display:none;position:fixed;inset:0;background:#05010d;z-index:60;overflow:auto}
+#detail>img{width:100%;height:400px;object-fit:cover;object-position:top}.pad{padding:18px}
+.close{position:absolute;top:14px;left:14px;background:#000;color:#fff;border:0;border-radius:50%;width:42px;height:42px;font-size:20px;z-index:2}
+.server{margin:10px 0;padding:15px;border:1px solid #5b00b8;border-radius:14px;background:#150826}
+#player{background:#000}#player img{width:100%;height:62vh;object-fit:cover;object-position:top}
+.prog{height:6px;background:#444;margin:20px 15px;border-radius:10px}.prog div{width:12%;height:100%;background:#ff00d4;border-radius:10px}
+.big{text-align:center;padding:35px 20px}.big h1{font-size:38px}.tick{text-align:left;margin:18px 35px;font-size:18px;line-height:2}
+input{width:100%;padding:15px;margin:8px 0;border-radius:12px;border:1px solid #7b00ff;background:#150826;color:#fff;font-size:16px}
+</style></head><body>
+<div id="intro"><div class="taaj">👑</div><h1 class="logo">CineMax <span>Pro</span></h1><p>Watch Unlimited Movies<br>& Web Series</p><div class="play">▶</div><p style="color:#ffd700;font-style:italic;font-size:22px">Entertainment<br>Without Limits...</p><div class="bar"><div></div></div><p>Loading... 80%</p></div>
+
 <div id="home" class="page on">
 <div class="top"><div>☰</div><b>👑 CineMax <span>Pro</span></b><div>⌕ 🔔</div></div>
-<div class="hero"><h1>PATHAAN</h1><br><button class="btn" onclick="khol('PATHAAN','pathaan')">▶ WATCH NOW</button></div>
-<h3>🔥 Trending Now 🔥</h3>
-<div class="row">
-<div class="card" onclick="khol('JAWAN','jawan')"><img src="https://picsum.photos/seed/jawan/300/450"><div>JAWAN</div></div>
-<div class="card" onclick="khol('TIGER 3','tiger3')"><img src="https://picsum.photos/seed/tiger3/300/450"><div>TIGER 3</div></div>
-<div class="card" onclick="khol('DUNKI','dunki')"><img src="https://picsum.photos/seed/dunki/300/450"><div>DUNKI</div></div>
-<div class="card" onclick="khol('ANIMAL','animal')"><img src="https://picsum.photos/seed/animal/300/450"><div>ANIMAL</div></div>
-</div>
-<h3>Browse Categories</h3>
+<div class="hero"><h1>PATHAAN</h1><br><button class="btn" style="width:180px" onclick="khol('PATHAAN',P.pathaan)">▶ WATCH NOW</button></div>
+<h3><span>🔥 Trending Now 🔥</span><small>See All ›</small></h3><div class="row" id="trending"></div>
+<h3><span>Browse Categories</span><small>See All ›</small></h3>
 <div class="cat"><div>🎬<br>Bollywood</div><div>⭐<br>Hollywood</div><div>🎞️<br>South</div><div>🎤<br>Punjabi</div><div>📺<br>Web Series</div><div>HD<br>Hindi Dubbed</div></div>
-<div class="premium"><div>🎁 <b>Get Premium</b><br>No Ads, More Fun!</div><button>Go Premium</button></div>
+<div class="premium"><div>🎁 <b>Get Premium</b><br>No Ads, More Fun!</div><button onclick="page('premium')">Go Premium</button></div>
 </div>
-<div id="movies" class="page"><div class="top"><b>Categories</b></div><div class="grid"><div>Bollywood<br>1K+ Movies</div><div>Hollywood<br>1K+ Movies</div><div>South Indian<br>800+ Movies</div><div>Punjabi<br>500+ Movies</div><div>Hindi Dubbed<br>700+ Movies</div><div>Web Series<br>300+ Series</div></div></div>
-<div id="series" class="page"><div class="top"><b>Web Series</b></div><div class="grid"><div>Series 1</div><div>Series 2</div><div>Series 3</div><div>Series 4</div></div></div>
-<div id="downloads" class="page"><div class="top"><b>Downloads</b></div><div class="list">⬇ Tiger 3<br><br>Abhi koi download nahi hai</div></div>
-<div id="profile" class="page"><div class="profile"><div style="font-size:65px">👑</div><h2>Vikas Kumar</h2><p style="color:#ff00d4">PRO Member</p></div><div class="list">☆ My Watchlist</div><div class="list">⬇ Download Manager</div><div class="list">◷ Watch History</div><div class="list">⚙ App Settings</div></div>
-<div id="detail"><button class="close" onclick="band()">←</button><img id="dimg"><div class="pad"><h1 id="dname"></h1><p>⭐ 8.4/10 &nbsp; 👁 120M Views &nbsp; ◷ 2h 49m</p><span class="tag">Action</span><span class="tag">Thriller</span><span class="tag">Drama</span><p>Language: Hindi &nbsp; Quality: 1080p</p><button class="btn" style="width:100%">▶ Play Now</button><br><br><button class="btn" style="width:100%;background:#1c0b33;border:1px solid #8b00ff">⬇ Download</button></div></div>
+
+<div id="movies" class="page"><div class="top"><div onclick="page('home')">←</div><b>Categories</b><div></div></div>
+<div class="tabs"><div class="on">Movies</div><div>Web Series</div></div>
+<div class="grid" id="catGrid"></div>
+<h3><span>Top Genres</span><small>See All ›</small></h3>
+<div class="cat"><div>Action</div><div>Comedy</div><div>Drama</div><div>Thriller</div><div>Horror</div><div>Sci-Fi</div></div></div>
+
+<div id="series" class="page"><div class="top"><b>Web Series</b></div><div class="grid" id="serGrid"></div></div>
+<div id="downloads" class="page"><div class="top"><div onclick="page('home')">←</div><b>Downloads</b><div></div></div>
+<div class="tabs"><div class="on">Downloading (1)</div><div>Completed (3)</div></div>
+<div class="list"><img id="dlImg"><div style="flex:1;margin-left:12px"><b>Tiger 3</b><br><small>48.6 MB / 1.4 GB &nbsp; 2.1 MB/s</small><div class="bar" style="width:100%;margin-top:8px"><div style="width:35%"></div></div></div><div>⏸</div></div>
+<div class="premium"><div>👑 <b>Upgrade to Premium</b><br>Download Faster & No Ads</div><button onclick="page('premium')">Upgrade Now</button></div></div>
+
+<div id="profile" class="page"><div class="top"><b>Profile</b><div></div><div></div></div>
+<div style="text-align:center;padding:20px"><div style="font-size:60px">👑</div><h2>Vikas Kumar <span style="background:#a100ff;font-size:12px;padding:4px 10px;border-radius:12px">PRO</span></h2><p style="color:#ff00d4">Premium Member</p></div>
+<div class="list" onclick="page('watchlist')"><span>☆ My Watchlist</span><span>›</span></div>
+<div class="list" onclick="page('downloads')"><span>⬇ Download Manager</span><span>›</span></div>
+<div class="list"><span>◷ Watch History</span><span>›</span></div>
+<div class="list"><span>🌐 Language</span><span>English ›</span></div>
+<div class="list" onclick="page('settings')"><span>⚙ App Settings</span><span>›</span></div>
+<div class="list" onclick="page('earn')" style="border:1px solid gold"><span>💰 Earn Money</span><span>›</span></div>
+<div class="list" onclick="page('admin')" style="border:1px solid #ff00d4"><span>🔐 Admin Panel</span><span>›</span></div></div>
+
+<div id="watchlist" class="page"><div class="top"><div onclick="page('profile')">←</div><b>My Watchlist</b><div></div></div><div id="wl"></div></div>
+<div id="premium" class="page"><div class="big"><div class="taaj">👑</div><h1>CineMax <span style="color:#ff00d4">Pro</span></h1><p style="color:#ffd700;font-style:italic;font-size:26px">Premium</p>
+<div class="tick">✅ No Ads Experience<br>✅ Fast Streaming<br>✅ Unlimited Downloads<br>✅ Exclusive Content</div>
+<button class="gold" style="width:85%;font-size:18px">Go Premium</button></div></div>
+<div id="settings" class="page"><div class="top"><div onclick="page('profile')">←</div><b>Settings</b><div></div></div>
+<div class="list"><span>🌙 App Theme</span><span>Black & Purple ›</span></div>
+<div class="list"><span>🎥 Video Quality</span><span>Auto ›</span></div>
+<div class="list"><span>🌐 Language</span><span>English ›</span></div>
+<div class="list"><span>💬 Subtitle</span><span>On ›</span></div>
+<div class="list"><span>🔔 Notifications</span><span>On 🟣</span></div>
+<div class="list"><span>🗑 Clear Cache</span><span>56 MB ›</span></div>
+<div class="list"><span>ℹ About Us</span><span>›</span></div></div>
+<div id="earn" class="page"><div class="big"><div style="font-size:90px">💰</div><h1>Earn Money<br>with <span style="color:#ff00d4">CineMax</span></h1>
+<div class="tick">✅ Show Ads & Earn<br>✅ Share App & Get Reward<br>✅ Get Daily Bonus</div>
+<button class="gold" style="width:85%;font-size:18px">Learn More</button></div></div>
+<div id="admin" class="page"><div class="top"><div onclick="page('profile')">←</div><b>🔐 Admin Panel</b><div></div></div>
+<div class="pad" id="loginBox"><input id="pass" type="password" placeholder="Password daal"><button class="btn" style="width:100%" onclick="login()">Login</button></div>
+<div class="pad" id="addBox" style="display:none"><input id="mname" placeholder="Movie ka naam"><input id="mposter" placeholder="Poster photo ka link"><button class="btn" style="width:100%" onclick="addMovie()">➕ Movie Jod De</button><p id="msg"></p></div></div>
+
+<div id="detail"><button class="close" onclick="band('detail')">←</button><img id="dimg"><div class="pad">
+<h1 id="dname" style="margin:0"></h1><p>⭐ 8.4/10 (IMDb) &nbsp; 👁 120M Views &nbsp; ◷ 2h 49m</p>
+<span class="tag">Action</span><span class="tag">Thriller</span><span class="tag">Drama</span>
+<p>A man who is on a mission to fight against corruption and injustice.</p>
+<p>Language: Hindi &nbsp;&nbsp; Quality: 1080p</p>
+<button class="btn" style="width:100%" onclick="playKhol()">▶ Play Now</button><br><br>
+<button class="btn" style="width:100%;background:#1c0b33;border:1px solid #8b00ff">⬇ Download</button>
+<p style="text-align:center">＋ Add to Watchlist</p><b>Available Servers:</b>
+<div class="server">👑 UFOLOAD (Recommended) &nbsp; <span style="color:#00e676">Fast</span></div>
+<div class="server">○ MixDrop (HD)</div><div class="server">○ VidCloud (HD)</div>
+<div class="server">○ Streamtape (HD)</div><div class="server">○ FileMoon (HD)</div>
+<h3><span>More Like This</span><small>See All ›</small></h3><div class="row" id="more"></div>
+</div></div>
+
+<div id="player"><div class="top"><div onclick="band('player')">←</div><b id="pname"></b><div>CC HD ⚙</div></div>
+<img id="pimg"><div class="prog"><div></div></div>
+<div style="display:flex;justify-content:space-between;padding:0 18px;font-size:20px"><span>⏸ &nbsp; 12:24 / 2:49:00</span><span>🔊 ⛶</span></div>
+<p style="text-align:center;color:#aaa">Ye abhi design wala player hai bhai, asli movie ka link Admin se jodenge</p></div>
+
 <div class="nav"><div class="on" onclick="page('home',this)">⌂<br>Home</div><div onclick="page('movies',this)">🎬<br>Movies</div><div onclick="page('series',this)">📺<br>Web Series</div><div onclick="page('downloads',this)">⬇<br>Downloads</div><div onclick="page('profile',this)">👤<br>Profile</div></div>
+
 <script>
-function page(id,el){document.querySelectorAll('.page').forEach(x=>x.classList.remove('on'));document.getElementById(id).classList.add('on');document.querySelectorAll('.nav div').forEach(x=>x.classList.remove('on'));el.classList.add('on');window.scrollTo(0,0)}
-function khol(name,seed){document.getElementById('dname').innerText=name;document.getElementById('dimg').src='https://picsum.photos/seed/'+seed+'/800/1000';document.getElementById('detail').style.display='block'}
-function band(){document.getElementById('detail').style.display='none'}
-</script>
-</body>
-</html>
+var W="https://en.wikipedia.org/wiki/Special:FilePath/";
+var P={pathaan:W+"Pathaan_film_poster.jpg?width=600",jawan:W+"Jawan_film_poster.jpg?width=600",tiger:W+"Tiger_3_poster.jpg?width=600",dunki:W+"Dunki_poster.jpg?width=600",animal:W+"Animal_(2023_film)_poster.jpg?width=600"};
+var movies=[["JAWAN",P.jawan],["TIGER 3",P.tiger],["DUNKI",P.dunki],["ANIMAL",P.animal],["PATHAAN",P.pathaan]];
+try{movies=JSON.parse(localStorage.getItem("meriMovies")||"[]").concat(movies)}catch(e){}
+function cards(el){document.getElementById(el).innerHTML=movies.map(function(m){return "<div class='card' onclick=\"khol('"+m[0]+"','"+m[1]+"')\"><img src='"+m[1]+"'><div>"+m[0]+"</div></div>"}).join("")}
+cards("trending");cards("more");
+var cats=[["Bollywood","1K+ Movies",P.jawan],["Hollywood","1K+ Movies",P.tiger],["South Indian","800+ Movies",P.animal],["Punjabi","500+ Movies",P.dunki],["Hindi Dubbed","700+ Movies",P.pathaan],["Web Series","300+ Series",P.jawan]];
+http://document.getElementById("catGrid").innerHTML=cats.map(function(c){return "<div style='background-image:linear-gradient(transparent,#000d),url("+c[2]+")'>"+c[0]+"<small>("+c[1]+")</small></div>"}).join("");
+http://document.getElementById("serGrid").innerHTML=cats.slice(0,4).map(function(c){return "<div style='background-image:linear-gradient(transparent,#000d),url("+c[2]+")'>"+c[0]+" Series</div>"}).join("");
+http://document.getElementById("dlImg").src=P.tiger;
+http://document.getElementById("wl").innerHTML=[["Pathaan","2h 26m",P.pathaan],["Jawan","2h 49m",P.jawan],["Animal","2h 43m",P.animal]].map(function(m){return "<div class='list' onclick=\"khol('"+m[0].toUpperCase()+"','"+m[2]+"')\"><img src='"+m[2]+"'><div style='flex:1;margin-left:12px'><b>"+m[0]+"</b><br><small>"+m[1]+"</small></div><div style='font-size:30px;color:#d400ff'>▶</div></div>"}).join("");
+function page(id,el){document.querySelectorAll('.page').forEach(x=>x.classList.remove('on'));document.getElementById(id).classList.add('on');if(el){document.querySelectorAll('.nav div').forEach(x=>x.classList.remove('on'));el.classList.add('on')}window.scrollTo(0,0)}
+var curName="",curImg="";
+function khol(n,i){curName=n;curImg=i;document.getElementById('dname').innerText=n;document.getElementById('dimg').src=i;document.getElementById('detail').style.display='block'}
+function playKhol(){document.getElementById('pname').innerText=curName;document.getElementById('pimg').src=curImg;document.getElementById('player').style.display='block'}
+function band(id){document.getElementById(id).style.display='none'}
+function login(){if(document.getElementById('pass').value=="1234"){loginBox.style.display='none';addBox.style.display='block'}else alert("Password galat hai bhai")}
+function addMovie(){var n=mname.value.trim().toUpperCase(),p=mposter.value.trim();if(!n||!p)return alert("Naam aur poster link dono daal");var s=[];try{s=JSON.parse(localStorage.getItem("meriMovies")||"[]")}catch(e){}s.unshift([n,p]);localStorage.setItem("meriMovies",JSON.stringify(s));movies.unshift([n,p]);cards("trending");cards("more");msg.innerText="✅ "+n+" jud gayi, Home pe dekh"}
+</script></body></html>
