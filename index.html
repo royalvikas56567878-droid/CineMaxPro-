@@ -5,7 +5,7 @@
 <title>CineMax Pro</title>
 <style>
 body{margin:0;background:#000;overflow:hidden}
-#screen{position:fixed;inset:0;background-image:url('IMG_20261224_222541_997.jpg');background-repeat:no-repeat;background-size:455% 326%;background-position:4% 2%;transition:opacity .25s}
+#parda{position:fixed;inset:0;background-image:url('IMG_20261224_222541_997.jpg');background-repeat:no-repeat;background-size:455% 326%;background-position:4% 2%}
 #load{position:fixed;left:8%;right:8%;bottom:8%;height:12px;background:#ffffff44;border-radius:20px;overflow:hidden;z-index:5}
 #load div{height:100%;width:0;background:linear-gradient(90deg,#8b00ff,#ff00d4);animation:bhare 3.2s ease forwards}
 @keyframes bhare{to{width:100%}}
@@ -14,35 +14,24 @@ body{margin:0;background:#000;overflow:hidden}
 </style>
 </head>
 <body>
-<div id="screen"></div>
+<div id="parda"></div>
 <div id="load"><div></div></div>
-<div id="back" onclick="jao('home')"></div>
-<div class="tap" style="left:0" onclick="jao('home')"></div>
-<div class="tap" style="left:20%" onclick="jao('categories')"></div>
-<div class="tap" style="left:40%" onclick="jao('player')"></div>
-<div class="tap" style="left:60%" onclick="jao('downloads')"></div>
-<div class="tap" style="left:80%" onclick="jao('profile')"></div>
+<div id="back" onclick="jao(35,2)"></div>
+<div class="tap" style="left:0" onclick="jao(35,2)"></div>
+<div class="tap" style="left:20%" onclick="jao(66,2)"></div>
+<div class="tap" style="left:40%" onclick="jao(4,50)"></div>
+<div class="tap" style="left:60%" onclick="jao(35,50)"></div>
+<div class="tap" style="left:80%" onclick="jao(97,50)"></div>
 <script>
-var page={
-intro:[4,2],home:[35,2],categories:[66,2],detail:[97,2],
-player:[4,50],downloads:[35,50],watchlist:[66,50],profile:[97,50],
-premium:[4,98],settings:[35,98],earn:[66,98],admin:[97,98]
-};
-var screen=document.getElementById('screen');
-function jao(name){
-var p=page[name];
-http://screen.style.opacity=0;
-setTimeout(function(){
-http://screen.style.backgroundPosition=p[0]+'% '+p[1]+'%';
-http://screen.style.opacity=1;
-http://document.getElementById('load').style.display=(name=='intro')?'block':'none';
-},180);
+function jao(x,y){
+var p=document.getElementById('parda');
+http://p.style.backgroundPosition=x+'% '+y+'%';
+http://document.getElementById('load').style.display='none';
 }
-http://screen.onclick=function(e){
-var x=e.clientX/window.innerWidth,y=e.clientY/window.innerHeight;
-if(y>0.25&&y<0.65&&x>0.08&&x<0.92){jao('detail')}
+http://document.getElementById('parda').onclick=function(e){
+if(e.clientY>window.innerHeight*0.25){jao(97,2)}
 };
-setTimeout(function(){jao('home')},3600);
+setTimeout(function(){jao(35,2)},3600);
 </script>
 </body>
 </html>
