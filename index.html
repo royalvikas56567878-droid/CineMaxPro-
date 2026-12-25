@@ -5,7 +5,7 @@
 <title>CineMax Pro</title>
 <style>
 body{margin:0;background:#000;overflow:hidden}
-#parda{position:fixed;inset:0;background-image:url('file_0000000023189211923d3f8dc586de7a.png');background-repeat:no-repeat;background-size:400% 175%;background-position:0% 0%}
+#parda{position:fixed;inset:0;background-image:url('file_0000000023189211923d3f8dc586de7a.png');background-repeat:no-repeat;background-size:400% 192%;background-position:0% 0%}
 #load{position:fixed;left:8%;right:8%;bottom:8%;height:12px;background:#ffffff44;border-radius:20px;overflow:hidden;z-index:5}
 #load div{height:100%;width:0;background:linear-gradient(90deg,#8b00ff,#ff00d4);animation:bhare 3.2s ease forwards}
 @keyframes bhare{to{width:100%}}
@@ -16,10 +16,10 @@ body{margin:0;background:#000;overflow:hidden}
 <body>
 <div id="parda"></div>
 <div id="load"><div></div></div>
-<div id="back" onclick="jao(33,0,400,175)"></div>
-<div class="tap" style="left:0" onclick="jao(33,0,400,175)"></div>
-<div class="tap" style="left:20%" onclick="jao(66,0,400,175)"></div>
-<div class="tap" style="left:40%" onclick="jao(66,0,400,175)"></div>
+<div id="back" onclick="jao(33,0,400,192)"></div>
+<div class="tap" style="left:0" onclick="jao(33,0,400,192)"></div>
+<div class="tap" style="left:20%" onclick="jao(66,0,400,192)"></div>
+<div class="tap" style="left:40%" onclick="jao(66,0,400,192)"></div>
 <div class="tap" style="left:60%" onclick="jao(64,73,455,455)"></div>
 <div class="tap" style="left:80%" onclick="jao(0,100,513,476)"></div>
 <script>
@@ -30,9 +30,9 @@ p['style']['backgroundPosition']=x+'% '+y+'%';
 document['getElementById']('load')['style']['display']='none';
 }
 document['getElementById']('parda')['onclick']=function(e){
-if(e['clientY']>window['innerHeight']*0.25){jao(100,0,400,175)}
+if(e['clientY']>window['innerHeight']*0.25){jao(100,0,400,192)}
 };
-setTimeout(function(){jao(33,0,400,175)},3600);
+setTimeout(function(){jao(33,0,400,192)},3600);
 </script>
 </body>
 </html>
