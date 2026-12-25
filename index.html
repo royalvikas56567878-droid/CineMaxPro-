@@ -4,35 +4,146 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CineMax Pro</title>
 <style>
-body{margin:0;background:#000;overflow:hidden}
-#parda{position:fixed;inset:0;background-image:url('file_0000000023189211923d3f8dc586de7a.png');background-repeat:no-repeat;background-size:400% 192%;background-position:0% 0%}
-#load{position:fixed;left:8%;right:8%;bottom:8%;height:12px;background:#ffffff44;border-radius:20px;overflow:hidden;z-index:5}
-#load div{height:100%;width:0;background:linear-gradient(90deg,#8b00ff,#ff00d4);animation:bhare 3.2s ease forwards}
+*{box-sizing:border-box;font-family:Arial}
+body{margin:0;background:#0b0014;color:#fff;padding-bottom:75px}
+#intro{position:fixed;inset:0;background:radial-gradient(circle at 50% 35%,#3d0066,#0b0014 70%);z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.logo{font-size:52px;font-weight:900}
+.logo span{color:#ff00d4}
+.tag{color:#ccc;margin-top:6px}
+#bar{width:78%;height:12px;background:#ffffff33;border-radius:20px;margin-top:45px;overflow:hidden}
+#bar div{height:100%;width:0;background:linear-gradient(90deg,#8b00ff,#ff00d4);animation:bhare 3.2s ease forwards}
 @keyframes bhare{to{width:100%}}
-.tap{position:fixed;bottom:0;height:11%;width:20%;z-index:6}
-#back{position:fixed;top:0;left:0;width:18%;height:9%;z-index:6}
+.page{display:none;padding:16px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.smalllogo{font-size:26px;font-weight:900}
+.smalllogo span{color:#ff00d4}
+.hero{margin-top:16px;height:330px;border-radius:22px;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(180deg,#00000022,#000000dd),linear-gradient(135deg,#ff5f00,#8b00ff)}
+.hero h1{font-size:46px;margin:0}
+.hero p{color:#ddd}
+.btn{background:linear-gradient(90deg,#8b00ff,#ff00d4);color:#fff;border:0;padding:13px 24px;border-radius:14px;font-size:17px;font-weight:bold}
+h2{margin:24px 0 12px}
+.row{display:flex;gap:12px;overflow-x:auto;padding-bottom:6px}
+.card{min-width:128px;height:185px;border-radius:16px;padding:12px;display:flex;align-items:flex-end;font-weight:900;font-size:20px}
+.c1{background:linear-gradient(160deg,#0077ff,#001a4d)}
+.c2{background:linear-gradient(160deg,#ff004c,#330011)}
+.c3{background:linear-gradient(160deg,#00b36b,#00331d)}
+.c4{background:linear-gradient(160deg,#ffb300,#4d2e00)}
+.c5{background:linear-gradient(160deg,#8b00ff,#220044)}
+.c6{background:linear-gradient(160deg,#00c2ff,#003344)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cat{height:110px;border-radius:18px;padding:16px;font-size:22px;font-weight:900;display:flex;align-items:flex-end}
+.item{background:#1c0b2e;border-radius:16px;padding:16px;margin-top:12px;display:flex;justify-content:space-between;align-items:center}
+.profile{text-align:center;margin-top:35px}
+.gola{width:105px;height:105px;border-radius:50%;margin:auto;background:linear-gradient(135deg,#8b00ff,#ff00d4);display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900}
+#nav{position:fixed;left:0;right:0;bottom:0;height:68px;background:#150424;display:flex;z-index:50}
+#nav div{flex:1;text-align:center;padding-top:10px;font-size:13px;color:#bbb}
+#nav b{display:block;font-size:21px}
+#player{position:fixed;inset:0;background:#000;z-index:80;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:25px}
+.play{width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,#8b00ff,#ff00d4);display:flex;align-items:center;justify-content:center;font-size:40px}
 </style>
 </head>
 <body>
-<div id="parda"></div>
-<div id="load"><div></div></div>
-<div id="back" onclick="jao(33,0,400,192)"></div>
-<div class="tap" style="left:0" onclick="jao(33,0,400,192)"></div>
-<div class="tap" style="left:20%" onclick="jao(66,0,400,192)"></div>
-<div class="tap" style="left:40%" onclick="jao(66,0,400,192)"></div>
-<div class="tap" style="left:60%" onclick="jao(64,73,455,455)"></div>
-<div class="tap" style="left:80%" onclick="jao(0,100,513,476)"></div>
+
+<div id="intro">
+<div class="logo">Cine<span>Max</span> Pro</div>
+<div class="tag">Watch Movies in HD</div>
+<div id="bar"><div></div></div>
+</div>
+
+<div id="home" class="page">
+<div class="top"><div class="smalllogo">Cine<span>Max</span></div><div style="font-size:24px">🔍 🔔</div></div>
+<div class="hero">
+<h1>PATHAAN</h1>
+<p>Action • Thriller • 2023 • HD</p>
+<div><button class="btn" onclick="chalao('Pathaan')">▶ Play Now</button></div>
+</div>
+<h2>Trending Now</h2>
+<div class="row">
+<div class="card c1" onclick="chalao('Jawan')">JAWAN</div>
+<div class="card c2" onclick="chalao('Tiger 3')">TIGER 3</div>
+<div class="card c3" onclick="chalao('Animal')">ANIMAL</div>
+<div class="card c4" onclick="chalao('Dunki')">DUNKI</div>
+<div class="card c5" onclick="chalao('Salaar')">SALAAR</div>
+<div class="card c6" onclick="chalao('Fighter')">FIGHTER</div>
+</div>
+<h2>Popular Movies</h2>
+<div class="row">
+<div class="card c5" onclick="chalao('War')">WAR</div>
+<div class="card c3" onclick="chalao('RRR')">RRR</div>
+<div class="card c2" onclick="chalao('KGF 2')">KGF 2</div>
+<div class="card c1" onclick="chalao('Dangal')">DANGAL</div>
+<div class="card c4" onclick="chalao('Shershaah')">SHERSHAAH</div>
+</div>
+</div>
+
+<div id="movies" class="page">
+<h1>Categories</h1>
+<div class="grid">
+<div class="cat c2">Action</div>
+<div class="cat c1">Comedy</div>
+<div class="cat c5">Drama</div>
+<div class="cat c3">Romance</div>
+<div class="cat c4">Thriller</div>
+<div class="cat c6">Horror</div>
+</div>
+<h2>All Movies</h2>
+<div class="row">
+<div class="card c1" onclick="chalao('Jawan')">JAWAN</div>
+<div class="card c2" onclick="chalao('Pathaan')">PATHAAN</div>
+<div class="card c3" onclick="chalao('Animal')">ANIMAL</div>
+<div class="card c4" onclick="chalao('Dunki')">DUNKI</div>
+</div>
+</div>
+
+<div id="downloads" class="page">
+<h1>Downloads</h1>
+<div class="item"><div><b>Pathaan</b><br><small>HD • 1.2 GB</small></div><button class="btn" onclick="chalao('Pathaan')">▶</button></div>
+<div class="item"><div><b>Jawan</b><br><small>HD • 1.1 GB</small></div><button class="btn" onclick="chalao('Jawan')">▶</button></div>
+<div class="item"><div><b>Tiger 3</b><br><small>HD • 980 MB</small></div><button class="btn" onclick="chalao('Tiger 3')">▶</button></div>
+</div>
+
+<div id="profile" class="page">
+<div class="profile">
+<div class="gola">V</div>
+<h1>Vikas Kumar</h1>
+<p style="color:#ff00d4"><b>Premium Member</b></p>
+</div>
+<div class="item"><span>❤️ My Watchlist</span><span>›</span></div>
+<div class="item"><span>⬇ Downloads</span><span>›</span></div>
+<div class="item"><span>⚙ Settings</span><span>›</span></div>
+<div class="item"><span>❓ Help</span><span>›</span></div>
+</div>
+
+<div id="player">
+<div class="play">▶</div>
+<h1 id="movieName">Movie</h1>
+<p>Video yaha chalegi. Apni video lagani hai to bol, wo bhi jod dunga.</p>
+<button class="btn" onclick="band()">← Back</button>
+</div>
+
+<div id="nav">
+<div onclick="dikhao('home')"><b>🏠</b>Home</div>
+<div onclick="dikhao('movies')"><b>🎬</b>Movies</div>
+<div onclick="dikhao('movies')"><b>📺</b>Web Series</div>
+<div onclick="dikhao('downloads')"><b>⬇</b>Downloads</div>
+<div onclick="dikhao('profile')"><b>👤</b>Profile</div>
+</div>
+
 <script>
-function jao(x,y,w,h){
-var p=document['getElementById']('parda');
-p['style']['backgroundSize']=w+'% '+h+'%';
-p['style']['backgroundPosition']=x+'% '+y+'%';
-document['getElementById']('load')['style']['display']='none';
+function d(id){return document['getElementById'](id)}
+function dikhao(id){
+var pages=['home','movies','downloads','profile'];
+for(var i=0;i<pages['length'];i++){d(pages[i])['style']['display']='none'}
+d(id)['style']['display']='block';
+window['scrollTo'](0,0);
 }
-document['getElementById']('parda')['onclick']=function(e){
-if(e['clientY']>window['innerHeight']*0.25){jao(100,0,400,192)}
-};
-setTimeout(function(){jao(33,0,400,192)},3600);
+function chalao(name){
+d('movieName')['innerText']=name;
+d('player')['style']['display']='flex';
+}
+function band(){d('player')['style']['display']='none'}
+dikhao('home');
+setTimeout(function(){d('intro')['style']['display']='none'},3600);
 </script>
 </body>
 </html>
