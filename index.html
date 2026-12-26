@@ -144,6 +144,38 @@ d('player')['style']['display']='flex';
 function band(){d('player')['style']['display']='none'}
 dikhao('home');
 setTimeout(function(){d('intro')['style']['display']='none'},3600);
+var PID='cinemaxpro-e8e56';
+var bx=document['createElement']('div');
+var hd=document['createElement']('h2');
+hd['innerText']='Godown Wali Movies';
+bx['appendChild'](hd);
+var gd=document['createElement']('div');
+gd['innerText']='Loading';
+gd['style']['display']='flex';
+gd['style']['gap']='12px';
+gd['style']['overflowX']='auto';
+bx['appendChild'](gd);
+d('home')['appendChild'](bx);
+fetch('https://firestore.googleapis.com/v1/projects/'+PID+'/databases/(default)/documents/Movies')['then'](function(r){return r['json']()})['then'](function(j){
+gd['innerHTML']='';
+var ds=j['documents']||[];
+ds['forEach'](function(doc){
+var f=doc['fields'];
+var c=document['createElement']('div');
+var im=document['createElement']('img');
+im['src']=(f['Poster']||f['poster'])['stringValue'];
+im['style']['width']='128px';
+im['style']['height']='185px';
+im['style']['objectFit']='cover';
+im['style']['borderRadius']='16px';
+var tt=document['createElement']('div');
+tt['innerText']=f['title']['stringValue'];
+c['appendChild'](im);
+c['appendChild'](tt);
+c['onclick']=function(){window['open']((f['Link']||f['link'])['stringValue'],'_blank')};
+gd['appendChild'](c);
+});
+});
 </script>
 </body>
 </html>
